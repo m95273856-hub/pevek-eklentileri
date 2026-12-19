@@ -20,11 +20,11 @@
         "name": "CizgiMax"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-        "fileHash": "sha256-57567c91ec5b749df174be3f7d5786db07c1ae4f8b775d874dbca10c6eb3b2e8",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
+        "fileHash": "sha256-6d1b5ac7cd3580e27276e961e5c52ddccccc6b74998abe09eaf20b530ec28e40",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355889,
+        "fileSize": 355918,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -33,7 +33,27 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 35002,
+        "version": 35001,
+        "internalName": "CizgiVeDizi",
+        "description": "\u00c7izgi ve Dizi (cizgivedizi.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiVeDizi.cs3",
+        "name": "CizgiVeDizi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+        "fileHash": "sha256-f4f5d81b762afc4ed687589c144f360031da1f7b5711bc2b93363a2dc0e92a01",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
+        "fileSize": 355856,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "m95273856-hub"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 35004,
         "internalName": "SezonlukDiziIzle",
         "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
@@ -41,10 +61,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
-        "fileHash": "sha256-1f6b8b533af9512fa3097a63e19b81562d0af887fc3fa53e9dd2c6387b1af9a1",
+        "fileHash": "sha256-1271fc87f60e88e50a42fb39a709140ebb44d46994dd9178127f8ab955168e1c",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355913,
+        "fileSize": 355889,
         "status": 1,
         "language": "tr",
         "authors": [
