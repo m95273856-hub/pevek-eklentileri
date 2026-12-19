@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 2,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/",
@@ -66,7 +66,7 @@
       "bxpway.org"
     ],
     "ajax": [],
-    "prefer": ["bxpway.org"],
+    "prefer": [],
     "only": false,
     "headers": null,
     "chain": null,
