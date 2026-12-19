@@ -10,8 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/m95273856-hub/
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **4kDizi** — https://www.4kdizi.com
 - **ÇizgiMax** — https://cizgimax.online
 
-## Paketler
-- **4kDizi**: 4kdizi

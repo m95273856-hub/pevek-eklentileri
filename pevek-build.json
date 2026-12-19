@@ -1,14 +1,12 @@
 {
-  "builtAt": "2026-12-19T16:44:13.687Z",
+  "builtAt": "2026-12-19T16:47:56.939Z",
   "repo": "m95273856-hub/pevek-eklentileri",
-  "sites": 2,
-  "bundles": 1,
+  "sites": 1,
+  "bundles": 0,
   "cloudstreamModules": [
-    "P4kDizi",
-    "CizgiMax",
-    "P4kDiziPaket"
+    "CizgiMax"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "nuvioPackets": [],
   "errors": []
 }
