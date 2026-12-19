@@ -13,3 +13,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-
 - **4kDizi** — https://www.4kdizi.com
 - **ÇizgiMax** — https://cizgimax.online
 
+## Paketler
+- **4kDizi**: 4kdizi
