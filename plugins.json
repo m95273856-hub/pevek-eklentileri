@@ -21,10 +21,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
-        "fileHash": "sha256-23ff85202ee66e6f625b844ccf1d860c2dc97defb1ab07b9810828ced423c101",
+        "fileHash": "sha256-fcb1a7393a5b8cfdce9d9eb81bfd4e98f2cc1a0c2b8c281263c32cd56f1be245",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355640,
+        "fileSize": 355645,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -33,7 +33,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 35001,
+        "version": 35003,
         "internalName": "P4kDizi",
         "description": "4kDizi (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/P4kDizi.cs3",
