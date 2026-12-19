@@ -9,10 +9,9 @@
       "id": "cizgimax",
       "name": "ÇizgiMax",
       "description": "cizgimax.online — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "35.0.1",
+      "version": "35.0.2",
       "author": "m95273856-hub",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
       "filename": "providers/cizgimax.js",
