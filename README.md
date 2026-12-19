@@ -10,8 +10,9 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
 - Sezonluk Dizi izle — https://sezonlukdizi.cc
+- ÇizgiMax — https://cizgimax.online
 
 ## Paketler
 - Sezonluk Dizi: sezonlukdiziizle
