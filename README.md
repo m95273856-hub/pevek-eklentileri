@@ -16,3 +16,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-
 
 ## Paketler
 - **Çizgi ve Dizi**: cizgivedizi
+- **F**: cizgifilmarsivi
