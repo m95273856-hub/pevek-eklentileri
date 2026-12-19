@@ -1,1 +1,42 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+        "fileHash": "sha256-385cccaf610f8194f6b507789d422ec619109cc8239e4f7f071a9b903d8f7cf0",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
+        "fileSize": 355798,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "m95273856-hub"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 35001,
+        "internalName": "SezonlukDiziIzle",
+        "description": "Sezonluk Dizi izle (sezonlukdizi.cc) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/SezonlukDiziIzle.cs3",
+        "name": "SezonlukDiziIzle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+        "fileHash": "sha256-0c70551fc4de9e9bc4bb94ce3d8c3d5fc895494248b8664511173f7a88470f34",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
+        "fileSize": 355833,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "m95273856-hub"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 35001,
+        "internalName": "SezonlukDiziPaket",
+        "description": "1 siteli paket: Sezonluk Dizi izle \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/SezonlukDiziPaket.cs3",
+        "name": "SezonlukDiziPaket"
+    }
+]
