@@ -17,4 +17,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Paketler
 - Sezonluk Dizi: sezonlukdiziizle
+- Çizgi ve Dizi: cizgivedizi
 <!-- pevek:son -->
