@@ -27,6 +27,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "cizgivedizi",
+      "name": "Çizgi ve Dizi",
+      "description": "cizgivedizi.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "m95273856-hub",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/cizgivedizi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "sezonlukdiziizle",
       "name": "Sezonluk Dizi izle",
       "description": "sezonlukdizi.cc — Pêvek ile üretildi · Pêvek ile yapılmıştır",
