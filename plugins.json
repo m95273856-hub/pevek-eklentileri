@@ -1,29 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
-        "fileHash": "sha256-3b006c9118cac34e7cd2812560b664dfde648689f408153e2329ee87ccd19b11",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355961,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "m95273856-hub"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 35006,
-        "internalName": "CizgiFilmArsivi",
-        "description": "\u00c7izgiFilm Ar\u015fivi (turkcecizgifilmarsivi.online) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiFilmArsivi.cs3",
-        "name": "CizgiFilmArsivi"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
         "fileHash": "sha256-463e3d671778d72cd758c91c4f67256a4d9ed5e2009fdc7af5a617be97d6302d",
         "apiVersion": 1,
@@ -42,69 +18,5 @@
         "description": "\u00c7izgiMax (cizgimax.online) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiMax.cs3",
         "name": "CizgiMax"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
-        "fileHash": "sha256-6d1b5ac7cd3580e27276e961e5c52ddccccc6b74998abe09eaf20b530ec28e40",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355918,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "m95273856-hub"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 35001,
-        "internalName": "CizgiVeDizi",
-        "description": "\u00c7izgi ve Dizi (cizgivedizi.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiVeDizi.cs3",
-        "name": "CizgiVeDizi"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=cizgivedizi.net&sz=128",
-        "fileHash": "sha256-acf0f3bf2035a0e11ff7dbfda48375634150f5cf903680c75c10b4dd06ea9b03",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 356008,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "m95273856-hub"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 35001,
-        "internalName": "CizgiVeDiziPaket",
-        "description": "1 siteli paket: \u00c7izgi ve Dizi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiVeDiziPaket.cs3",
-        "name": "CizgiVeDiziPaket"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
-        "fileHash": "sha256-ec1f799547be36390fc7e307d6011120aaba4ad54055c44b627a705980b6b380",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355727,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "m95273856-hub"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary",
-            "Live"
-        ],
-        "version": 35001,
-        "internalName": "FPaket",
-        "description": "1 siteli paket: \u00c7izgiFilm Ar\u015fivi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/FPaket.cs3",
-        "name": "FPaket"
     }
 ]
