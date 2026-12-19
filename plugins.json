@@ -18,45 +18,5 @@
         "description": "\u00c7izgiMax (cizgimax.online) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiMax.cs3",
         "name": "CizgiMax"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
-        "fileHash": "sha256-fcb1a7393a5b8cfdce9d9eb81bfd4e98f2cc1a0c2b8c281263c32cd56f1be245",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355645,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "m95273856-hub"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 35003,
-        "internalName": "P4kDizi",
-        "description": "4kDizi (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/P4kDizi.cs3",
-        "name": "P4kDizi"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
-        "fileHash": "sha256-9f45101718348a91af6449ebbffef611c19882bc4923bb59771893df0adeac25",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355769,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "m95273856-hub"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 35001,
-        "internalName": "P4kDiziPaket",
-        "description": "1 siteli paket: 4kDizi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/P4kDiziPaket.cs3",
-        "name": "P4kDiziPaket"
     }
 ]
