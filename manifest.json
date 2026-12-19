@@ -6,6 +6,28 @@
   "author": "m95273856-hub",
   "scrapers": [
     {
+      "id": "cizgifilmarsivi",
+      "name": "ÇizgiFilm Arşivi",
+      "description": "turkcecizgifilmarsivi.online — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.2",
+      "author": "m95273856-hub",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/cizgifilmarsivi.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "cizgimax",
       "name": "ÇizgiMax",
       "description": "cizgimax.online — Pêvek ile üretildi · Pêvek ile yapılmıştır",
