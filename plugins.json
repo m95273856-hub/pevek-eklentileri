@@ -79,5 +79,26 @@
         "description": "1 siteli paket: \u00c7izgi ve Dizi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiVeDiziPaket.cs3",
         "name": "CizgiVeDiziPaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
+        "fileHash": "sha256-08a44d7b1c56396037c12430c49cc1dfcaacb31c5b9b16d5bf74819c2ba9ac60",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
+        "fileSize": 355699,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "m95273856-hub"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35001,
+        "internalName": "FPaket",
+        "description": "1 siteli paket: \u00c7izgiFilm Ar\u015fivi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/FPaket.cs3",
+        "name": "FPaket"
     }
 ]
