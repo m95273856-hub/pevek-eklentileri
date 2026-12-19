@@ -16,5 +16,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - ÇizgiMax — https://cizgimax.online
 
 ## Paketler
+- F: cizgifilmarsivi
 - Çizgi ve Dizi: cizgivedizi
 <!-- pevek:son -->
