@@ -1,20 +1,19 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
-        "fileHash": "sha256-05723232558a4731ffdd399f947e218386d500d6a2f8d8270d4ca4c7658ecacf",
+        "fileHash": "sha256-463e3d671778d72cd758c91c4f67256a4d9ed5e2009fdc7af5a617be97d6302d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 356018,
+        "fileSize": 355994,
         "status": 1,
         "language": "tr",
         "authors": [
             "m95273856-hub"
         ],
         "tvTypes": [
-            "Movie",
             "TvSeries"
         ],
-        "version": 35001,
+        "version": 35002,
         "internalName": "CizgiMax",
         "description": "\u00c7izgiMax (cizgimax.online) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiMax.cs3",
