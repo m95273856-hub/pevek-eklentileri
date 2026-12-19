@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/m95273856-hub/
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **ÇizgiMax** — https://cizgimax.online
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 
 ## Paketler
