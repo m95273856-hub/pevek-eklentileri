@@ -15,4 +15,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-
 - **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 
 ## Paketler
+- **Çizgi ve Dizi**: cizgivedizi
 - **Sezonluk Dizi**: sezonlukdiziizle
