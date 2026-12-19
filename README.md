@@ -12,8 +12,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-
 ## Siteler
 - **ÇizgiMax** — https://cizgimax.online
 - **Çizgi ve Dizi** — https://cizgivedizi.net
-- **Sezonluk Dizi izle** — https://sezonlukdizi.cc
 
 ## Paketler
 - **Çizgi ve Dizi**: cizgivedizi
-- **Sezonluk Dizi**: sezonlukdiziizle
