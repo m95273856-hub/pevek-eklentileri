@@ -13,4 +13,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Siteler (2)
 - 4kDizi — https://www.4kdizi.com
 - ÇizgiMax — https://cizgimax.online
+
+## Paketler
+- 4kDizi: 4kdizi
 <!-- pevek:son -->
