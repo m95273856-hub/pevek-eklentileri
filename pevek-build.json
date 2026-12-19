@@ -1,20 +1,12 @@
 {
-  "builtAt": "2026-12-19T16:14:15.847Z",
+  "builtAt": "2026-12-19T16:18:21.061Z",
   "repo": "m95273856-hub/pevek-eklentileri",
-  "sites": 3,
-  "bundles": 2,
+  "sites": 1,
+  "bundles": 0,
   "cloudstreamModules": [
-    "CizgiFilmArsivi",
-    "CizgiMax",
-    "CizgiVeDizi",
-    "CizgiVeDiziPaket",
-    "FPaket"
+    "CizgiMax"
   ],
-  "nuvioProviders": 3,
+  "nuvioProviders": 1,
   "nuvioPackets": [],
-  "errors": [],
-  "nuvioLive": {
-    "written": false,
-    "reason": "cheerio yok"
-  }
+  "errors": []
 }
