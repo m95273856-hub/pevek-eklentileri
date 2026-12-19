@@ -4,9 +4,9 @@
   "name": "ÇizgiMax",
   "mainUrl": "https://cizgimax.online",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ara/?q={query}",
