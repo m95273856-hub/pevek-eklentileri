@@ -1,5 +1,26 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
+        "fileHash": "sha256-3e711a6a5abf7d2039ff1954196326201a3c2806fa05eb4c993c7b357f6c496a",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
+        "fileSize": 355968,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "m95273856-hub"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 35002,
+        "internalName": "CizgiFilmArsivi",
+        "description": "\u00c7izgiFilm Ar\u015fivi (turkcecizgifilmarsivi.online) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiFilmArsivi.cs3",
+        "name": "CizgiFilmArsivi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
         "fileHash": "sha256-463e3d671778d72cd758c91c4f67256a4d9ed5e2009fdc7af5a617be97d6302d",
         "apiVersion": 1,
