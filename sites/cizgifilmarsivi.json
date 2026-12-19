@@ -4,9 +4,9 @@
   "name": "ÇizgiFilm Arşivi",
   "mainUrl": "https://turkcecizgifilmarsivi.online",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary", "Music", "Live"],
   "iconUrl": "",
-  "version": 2,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/sitemap-bolumler.xml",
