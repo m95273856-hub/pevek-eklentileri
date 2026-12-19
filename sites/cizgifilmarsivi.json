@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/sitemap-bolumler.xml",
@@ -63,9 +63,14 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": ["vidmoly.net"],
+    "capturedHosts": [
+      "vidmoly.net",
+      "edge2-waw-sprintcdn.r66nv9ed.com",
+      "byseraguci.com",
+      "bxpway.org"
+    ],
     "ajax": [],
-    "prefer": [],
+    "prefer": ["bxpway.org"],
     "only": false,
     "headers": null,
     "chain": null,
