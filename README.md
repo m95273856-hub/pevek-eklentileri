@@ -12,4 +12,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (1)
 - Sezonluk Dizi izle — https://sezonlukdizi.cc
+
+## Paketler
+- Sezonluk Dizi: sezonlukdiziizle
 <!-- pevek:son -->
