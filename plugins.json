@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
-        "fileHash": "sha256-3e711a6a5abf7d2039ff1954196326201a3c2806fa05eb4c993c7b357f6c496a",
+        "fileHash": "sha256-3b006c9118cac34e7cd2812560b664dfde648689f408153e2329ee87ccd19b11",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355968,
+        "fileSize": 355961,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,9 +12,12 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
         ],
-        "version": 35002,
+        "version": 35006,
         "internalName": "CizgiFilmArsivi",
         "description": "\u00c7izgiFilm Ar\u015fivi (turkcecizgifilmarsivi.online) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/CizgiFilmArsivi.cs3",
@@ -82,10 +85,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
-        "fileHash": "sha256-08a44d7b1c56396037c12430c49cc1dfcaacb31c5b9b16d5bf74819c2ba9ac60",
+        "fileHash": "sha256-ec1f799547be36390fc7e307d6011120aaba4ad54055c44b627a705980b6b380",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/m95273856-hub/pevek-eklentileri",
-        "fileSize": 355699,
+        "fileSize": 355727,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -93,7 +96,10 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "Anime",
+            "Documentary",
+            "Live"
         ],
         "version": 35001,
         "internalName": "FPaket",
