@@ -1,0 +1,30 @@
+{
+  "id": "pevek.m95273856-hub.pevek-eklentileri",
+  "name": "Pêvek · m95273856-hub/pevek-eklentileri",
+  "version": "2026.12.19",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
+  "author": "m95273856-hub",
+  "scrapers": [
+    {
+      "id": "sezonlukdiziizle",
+      "name": "Sezonluk Dizi izle",
+      "description": "sezonlukdizi.cc — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "35.0.1",
+      "author": "m95273856-hub",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/sezonlukdiziizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    }
+  ]
+}

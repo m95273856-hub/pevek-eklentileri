@@ -1,0 +1,13 @@
+{
+  "builtAt": "2026-12-19T14:48:00.632Z",
+  "repo": "m95273856-hub/pevek-eklentileri",
+  "sites": 1,
+  "bundles": 1,
+  "cloudstreamModules": [
+    "SezonlukDiziIzle",
+    "SezonlukDiziPaket"
+  ],
+  "nuvioProviders": 1,
+  "nuvioPackets": [],
+  "errors": []
+}
