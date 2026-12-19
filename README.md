@@ -10,6 +10,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/m95273856-hub/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
+- 4kDizi — https://www.4kdizi.com
 - ÇizgiMax — https://cizgimax.online
 <!-- pevek:son -->
